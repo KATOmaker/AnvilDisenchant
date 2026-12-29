@@ -1,0 +1,14 @@
+name: AnvilDisenchant
+version: 1.0.0
+main: laglegal.anvildisenchant.AnvilDisenchant
+api-version: '1.21'
+description: Remove enchantments from items crushed by a falling anvil, placing each enchantment on its own book.
+author: KATOmaker
+permissions:
+  anvildisenchant.admin:
+    description: Allows reloading and inspecting the plugin configuration.
+    default: op
+commands:
+  anvildisenchant:
+    description: Admin commands for AnvilDisenchant.
+    usage: /<command> <reload|status>

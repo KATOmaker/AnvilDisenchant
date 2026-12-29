@@ -1,0 +1,32 @@
+# AnvilDisenchant - configuração
+#
+# Como usar no jogo:
+#   1. Jogue no chão a ferramenta/armadura encantada.
+#   2. Jogue livros comuns (1 para cada encantamento que deseja extrair).
+#   3. Solte uma bigorna de cima para cair sobre os itens.
+#   Cada encantamento vai para um livro encantado separado, consumindo 1 livro comum.
+#   A ferramenta volta sem os encantamentos extraídos.
+
+# Raio horizontal (blocos) de busca de itens ao redor do local de impacto da bigorna.
+radius: 1.5
+
+# Altura (blocos) da caixa de busca, centrada no local de impacto.
+vertical-radius: 1.0
+
+# Restringe a operação a um bloco de piso específico (ex: OBSIDIAN ou CRYING_OBSIDIAN).
+# Deixe vazio para funcionar em qualquer piso.
+required-floor-block: ""
+
+# Se true, maldições (Binding Curse / Vanishing Curse) também são extraídas.
+# Se false, elas permanecem no item.
+extract-curses: false
+
+# Se true, zera o custo de reparo (repair cost) do item após a extração.
+reset-repair-cost: true
+
+# Se true, também permite dividir livros encantados com mais de 1 encantamento
+# usando livros comuns (1 encantamento por livro novo).
+allow-enchanted-book-splitting: true
+
+# Tocar som de bigorna ao concluir a extração.
+play-sound: true
